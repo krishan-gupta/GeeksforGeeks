@@ -21,9 +21,66 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (3)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-02 19:53:17
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    void segregate0and1(int[] arr) {
+        int i=0 ;
+        int j= arr.length - 1 ;
+        while(i<j){
+            if(arr[i]==0){
+                i++;
+                continue;
+            }else if(arr[j]==1){
+                j--;
+                continue;
+            }else if(arr[i]==1 && arr[j]==0){
+                arr[i]= 0;
+                arr[j] = 1;
+            }
+        }
+    }
+}
+```
+
+#### Solution 2 (Java)
+
+- **Submitted:** 2026-12-02 19:51:29
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    void segregate0and1(int[] arr) {
+        int i=0 ;
+        int j= arr.length - 1 ;
+        while(i<j){
+            if(arr[i]==0){
+                i++;
+                continue;
+            }else if(arr[j]==1){
+                j--;
+                continue;
+            }else if(arr[i]==1 && arr[j]==0){
+                arr[i]= 0;
+                arr[j] = 1;
+            }else if(arr[j]==0 && arr[j]==1){
+                arr[i]= 1;
+                arr[j] = 0;
+            }
+        }
+    }
+}
+```
+
+#### Solution 3 (Java)
 
 - **Submitted:** 2026-12-02 17:21:18
 - **Status:** Correct
@@ -55,4 +112,4 @@ class Solution {
 }
 ```
 
-*Generated on: 02/12/2026, 17:23:08*
+*Generated on: 02/12/2026, 19:55:40*
